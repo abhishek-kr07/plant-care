@@ -1,0 +1,26 @@
+# Compiled Java bytecode
+*.class
+out/
+
+# SQLite database file (contains local data, not meant for version control)
+*.db
+*.db-shm
+*.db-wal
+
+# IDE files
+.idea/
+*.iml
+.vscode/
+*.project
+*.classpath
+.settings/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Build artifacts
+*.jar
+# Keep lib/*.jar (dependencies) by not ignoring lib/
+!lib/*.jar
